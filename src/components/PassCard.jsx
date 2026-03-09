@@ -17,7 +17,6 @@ function PassCard({ id, image, title, price, discount = 0 }) {
           className="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105"
         />
 
-        {/* Discount Badge */}
         {discount > 0 && (
           <span className="absolute px-2.5 py-1 text-xs font-bold text-black rounded-md shadow-sm top-3 left-3 bg-green-400 tracking-wide">
             {discount}% OFF
@@ -25,15 +24,12 @@ function PassCard({ id, image, title, price, discount = 0 }) {
         )}
       </div>
 
-      {/* Content Section */}
       <div className="flex flex-col flex-1 p-5">
         
-        {/* Title */}
         <h3 className="mb-4 text-lg font-semibold tracking-tight text-white line-clamp-1" title={title}>
           {title}
         </h3>
 
-        {/* Price Section */}
         <div className="flex items-center justify-between mt-auto mb-5">
           <div className="flex flex-col">
             <span className="text-xs font-medium text-gray-500 uppercase tracking-wider mb-1">
@@ -52,7 +48,6 @@ function PassCard({ id, image, title, price, discount = 0 }) {
           </div>
         </div>
 
-        {/* Button */}
         <button
         onClick={() => addToCart({id, title, price, image})}
         className="w-full py-2.5 font-medium text-black transition-all duration-200 rounded-lg bg-green-400 hover:bg-green-300 active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-green-400/50">

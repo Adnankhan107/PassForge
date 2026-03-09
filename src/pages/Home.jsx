@@ -8,7 +8,6 @@ function Home() {
       {/* main container */}
       <div className="max-w-7xl mx-auto px-6 py-16 flex flex-col md:flex-row items-center gap-12">
         
-        {/* LEFT — Image */}
         <div className="flex-1">
           <img
             src={Heroimg}
@@ -17,7 +16,6 @@ function Home() {
           />
         </div>
 
-        {/* RIGHT — Text */}
         <div className="flex-1 space-y-6">
           
           <h1 className="text-4xl md:text-5xl font-bold leading-tight">
@@ -30,7 +28,6 @@ function Home() {
             prices. Built for speed, simplicity, and gamers who want the best value.
           </p>
 
-          {/* Buttons */}
           <div className="flex gap-4">
             <Link to="/store"
               className="px-6 py-3 rounded-lg bg-green-400 text-black font-semibold
